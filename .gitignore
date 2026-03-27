@@ -1,0 +1,38 @@
+# =========================
+# Credentials & Secrets
+# =========================
+.env
+*.env
+.env.*
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+env/
+.venv/
+Scripts/
+bin/
+
+# =========================
+# Pytest & Test Reports
+# =========================
+.pytest_cache/
+report.html
+assets/
+*.log
+
+# =========================
+# Python Bytecode
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# IDEs & Editor Settings
+# =========================
+.vscode/
+.idea/
+*.swp
+.DS_Store
