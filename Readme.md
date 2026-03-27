@@ -179,13 +179,7 @@ Enable an LLM-driven orchestration layer that can autonomously ingest product an
 - Token leakage: implement ephemeral tokens and ensure they never land in VCS; scrub logs before archiving.
 - Overtrust in LLM outputs: enforce a human review gate for high-risk changes and maintain a rollback process.
 
-### Practical next steps (what I can do for you)
-
-- Add a detailed design doc (MD) describing the orchestrator interfaces and sandbox spec.
-- Create a small prototype that generates one pytest file from an OpenAPI snippet and runs it in a disposable environment.
-- Produce a PlantUML or PNG diagram of the agentic workflow for inclusion in the repo.
-
-Below is a compact Mermaid flowchart showing the agentic flow. Paste the block into a Mermaid renderer to visualize it.
+### Below is a compact Mermaid flowchart showing the agentic flow. Paste the block into a Mermaid renderer to visualize it.
 
 ```mermaid
 flowchart LR
@@ -251,9 +245,3 @@ Notes on the diagram:
 - Possible improvements: expand client coverage (more GitHub endpoints), add contract tests against OpenAPI, and introduce recorded response fixtures (VCR) for deterministic CI runs.
 
 ---
-
-If you'd like, I can also:
-
-- produce a PlantUML or PNG export of the UML diagram
-- add a small CONTRIBUTING.md and a GitHub Actions workflow to run the tests on PRs
-
